@@ -1,0 +1,90 @@
+ 
+            body {
+                background-color:rgb(127, 201, 195);
+                background-size: cover;
+                background-repeat: no-repeat;
+                background-position: center;
+                text-align: center;
+                font-family: 'Times New Roman', Times, serif;
+                font-size: medium;
+            }
+            header{
+                background-color:#333;
+                color:white;
+                padding: 12px;
+                position: relative  ;
+                text-align: center;
+            }
+            .logo{
+                height: 80px;
+                margin-left: 20px;
+
+            }
+            h1{
+                font-size:60px;
+                font-family: 'Times New Roman', Times, serif;
+                color:white ;
+            }
+            h2{
+                font-size: 38px;
+        
+            }
+            nav{
+                display: flex;
+                justify-content: center;
+            }
+            nav ul {
+                list-style-type: none;
+                margin:0;
+                padding:0;
+                overflow: hidden;
+                background-color: #2a714e;
+                font-size: 25px;
+        
+
+            }
+            nav li{
+                float: left;
+            }
+            nav li a{
+                display:inline;
+                color: white;
+                text-align: center;
+                padding: 16px;
+                text-decoration: none;
+            }
+            nav li a:hover {
+                      background-color: #3f1212;
+            }
+            @media (max-width: 768px) {
+            .art-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+            nav ul li {
+                display: block;
+                margin: 10px 0;
+            }}
+
+            div.mycontainer {
+                width:100%;
+                overflow:auto;
+               
+                
+
+            }
+            div.mycontainer div {
+                width:33%;
+                float:left;
+            
+            }
+        
+            footer {
+                background: #333;
+                color: white;
+                padding: 10px;
+                position: relative;
+                bottom: 0;
+                width: 100%;
+            }
+        
